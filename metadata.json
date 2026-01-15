@@ -1,0 +1,5 @@
+{
+  "name": "Copy of GlassPOS System",
+  "description": "A modern, offline-first Point of Sale system built with React, Electron, and SQLite featuring a Soft Glass Neumorphism design.",
+  "requestFramePermissions": []
+}
